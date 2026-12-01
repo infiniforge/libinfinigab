@@ -1,0 +1,11 @@
+# Local build and editor output
+.gradle/
+**/build/
+.cxx/
+local.properties
+.idea/
+*.iml
+__pycache__/
+*.py[cod]
+.env
+.env.*
