@@ -3,8 +3,7 @@
 Reusable speech-to-text and text-to-speech integration for InfiniForge applications.
 
 **Status: planned, documentation only.** There is no implementation, public API,
-build, published artifact, or installable application yet. No AI provider, speech
-engine, model, or theme-format expansion has been selected by creating this repository.
+build, published artifact, or installable application yet. No speech engine, model, voice, or language pack has been selected yet.
 
 ## Scope
 
@@ -38,6 +37,7 @@ No build or device behavior is claimed by this scaffold.
 
 ## Documentation
 
+- [Framework integration and planned toolchain](docs/framework.md)
 - [Architecture and ownership](docs/architecture.md)
 - [Documentation index](docs/README.md)
 - [Ecosystem map](docs/ECOSYSTEM.md)

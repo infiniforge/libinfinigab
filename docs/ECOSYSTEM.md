@@ -6,7 +6,7 @@ InfiniForge is a set of independently buildable and released Android application
 
 ## Component inventory
 
-The inventory contains 11 applications (7 with standalone builds and 4 planned placeholders), 15 shared libraries, and 1 canonical asset repository.
+The inventory contains 11 applications (7 with standalone builds and 4 planned placeholders), 16 shared libraries, and 1 canonical asset repository.
 
 ### Applications
 
@@ -162,7 +162,7 @@ The inventory contains 11 applications (7 with standalone builds and 4 planned p
 
 **Optional/runtime integrations:** None recorded
 
-**Public API and architecture documentation:** [README.md](https://github.com/infiniforge/infiniskin/blob/main/README.md), [architecture.md](https://github.com/infiniforge/infiniskin/blob/main/docs/architecture.md)
+**Public API and architecture documentation:** [README.md](https://github.com/infiniforge/infiniskin/blob/main/README.md), [architecture.md](https://github.com/infiniforge/infiniskin/blob/main/docs/architecture.md), [framework.md](https://github.com/infiniforge/infiniskin/blob/main/docs/framework.md)
 
 ### Shared libraries
 
@@ -360,7 +360,7 @@ The inventory contains 11 applications (7 with standalone builds and 4 planned p
 
 **Optional/runtime integrations:** None recorded
 
-**Public API and architecture documentation:** [README.md](https://github.com/infiniforge/libinfinibrain/blob/main/README.md), [architecture.md](https://github.com/infiniforge/libinfinibrain/blob/main/docs/architecture.md)
+**Public API and architecture documentation:** [README.md](https://github.com/infiniforge/libinfinibrain/blob/main/README.md), [architecture.md](https://github.com/infiniforge/libinfinibrain/blob/main/docs/architecture.md), [framework.md](https://github.com/infiniforge/libinfinibrain/blob/main/docs/framework.md)
 
 #### [libinfinigab](https://github.com/infiniforge/libinfinigab)
 
@@ -374,7 +374,21 @@ The inventory contains 11 applications (7 with standalone builds and 4 planned p
 
 **Optional/runtime integrations:** None recorded
 
-**Public API and architecture documentation:** [README.md](https://github.com/infiniforge/libinfinigab/blob/main/README.md), [architecture.md](https://github.com/infiniforge/libinfinigab/blob/main/docs/architecture.md)
+**Public API and architecture documentation:** [README.md](https://github.com/infiniforge/libinfinigab/blob/main/README.md), [architecture.md](https://github.com/infiniforge/libinfinigab/blob/main/docs/architecture.md), [framework.md](https://github.com/infiniforge/libinfinigab/blob/main/docs/framework.md)
+
+#### [libinfinifx](https://github.com/infiniforge/libinfinifx)
+
+**State:** active · **Build:** standalone library build · **Versions:** no published release verified; build declares `0.1.0`
+
+**Purpose:** Reusable Android GLES image effects, simulations, and texture compositing. Owns a standalone GLES 3.0 graph/effect API, pooled RGBA8 render targets, versioned preset JSON, compositing, and per-node visual effect state. Built-ins include pass-through, CRT/LCD, album-art rotozoom, kaleidoscope, analytic water refraction, heat ripple, fire generation, and alpha/add blending. Host applications own input/output textures, EGL lifecycle, media clocks, audio analysis, file formats, display layout, and UI. Effects do not share mutable simulation fields. The Infinimedia host adapter is app-owned; the library has no application source dependency or published artifact.
+
+**Pinned source dependency closure:** None declared
+
+**Exact dependency pins:** Use the component's Gradle/package metadata; no ecosystem source lock is declared.
+
+**Optional/runtime integrations:** [infinimedia](https://github.com/infiniforge/infinimedia)
+
+**Public API and architecture documentation:** [README.md](https://github.com/infiniforge/libinfinifx/blob/main/README.md), [api.md](https://github.com/infiniforge/libinfinifx/blob/main/docs/api.md), [architecture.md](https://github.com/infiniforge/libinfinifx/blob/main/docs/architecture.md), [effects.md](https://github.com/infiniforge/libinfinifx/blob/main/docs/effects.md), [integration.md](https://github.com/infiniforge/libinfinifx/blob/main/docs/integration.md)
 
 ### Canonical assets
 
